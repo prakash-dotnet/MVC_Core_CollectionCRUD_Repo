@@ -1,0 +1,16 @@
+﻿@model Employ
+
+<h2>Edit Employ</h2>
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label>Salary</label>
+        <input asp-for="Salary" />
+    </div>
+    <button type="submit">Update</button>
+</form>
+<a asp-action="Index">Back to List</a>

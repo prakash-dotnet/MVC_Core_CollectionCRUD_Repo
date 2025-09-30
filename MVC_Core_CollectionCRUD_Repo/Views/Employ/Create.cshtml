@@ -1,0 +1,15 @@
+﻿@model Employ
+
+<h2>Create Employ</h2>
+<form asp-action="Create">
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+    <div>
+        <label>Salary</label>
+        <input asp-for="Salary" />
+    </div>
+    <button type="submit">Save</button>
+</form>
+<a asp-action="Index">Back to List</a>
